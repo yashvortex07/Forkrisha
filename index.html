@@ -15,6 +15,12 @@ canvas{position:absolute;left:0;top:0;display:block}
 </head>
 <body>
 <div id="box"><canvas id="s"></canvas><canvas id="u"></canvas></div>
+<div id="music-screen" style="position:fixed;inset:0;background:#080008;z-index:99999;display:flex;align-items:center;justify-content:center;flex-direction:column;color:white;font-family:Arial;text-align:center">
+  <h2>For You ❤️</h2>
+  <p>A little surprise awaits...</p>
+  <button onclick="document.getElementById('song').play();document.getElementById('music-screen').remove()" style="padding:15px 30px;border:0;border-radius:30px;background:#ff69b4;color:white;font-size:18px">Tap to Enter ❤️</button>
+</div>
+<audio id="song" src="angel.m4a" loop></audio>
 <script>
 (function(){
 var DW=720,STAGE=700,COLS=104,ASP=1.65,LOOP=24;
